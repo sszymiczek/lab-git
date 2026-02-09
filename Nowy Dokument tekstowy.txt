@@ -1,2 +1,3 @@
 wiadomość
 feature1commit
+feature2commit
